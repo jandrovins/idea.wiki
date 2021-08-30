@@ -13,5 +13,3 @@
     * Es decir, confirmar cada cambio funcional tan pronto como lo implementes y evitar confirmar todo tu trabajo sólo cuando hayas terminado la nueva función. 
     * "Linealmente" significa que si implementaste el cambio funcional *A* antes del cambio funcional *B*, deberías confirmarlo en el orden en que fueron implementados. *B* no debe ser confirmado antes de *A*.
     * El propósito de esta regla en particular es mantener limpio el historial de Git y estar preparado para revertir los cambios cuando sea necesario.
-
-Traducción realizada con la versión gratuita del traductor www.DeepL.com/Translator

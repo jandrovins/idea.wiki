@@ -1,10 +1,12 @@
-# What is ιδέα?
+# Qué es ιδέα?
 
-ιδέα is an application with the purpose of expanding the coverage of education, through interactive and dynamic ideas, in which it is possible to apply improvements to the educational system through the implementation of international models that facilitate learning, from both a technical and socio-emotional point of view.
+Idéa es una aplicación con el propósito de ampliar la cobertura de educación, mediante ideas interactivas y dinámicas, en la cual se permita aplicar mejoras al sistema educativo por medio de la ejecución de modelos internacionales que faciliten el aprendizaje, desde un punto de vista tanto técnico como socio-emocional.
 
-It should also be noted that it has been conceived with a focus on learning and training, not on certification. In other words, it is intended to present material dedicated to teaching and literacy. It consists of support that is not necessarily linked to an academic degree.
+Cabe destacar además, que la misma se ha concebido con un enfoque hacia el aprendizaje y la formación, no a la certificación. Es decir, se pretende exponer material dedicado a la enseñanza y alfabetización. Consiste en un apoyo que no va necesariamente enlazado a un grado académico.
 
-# Authors
+# Autores
 * Adrián Gutiérrez
 * Simón Flórez
 * Vincent Arcila
+
+# 

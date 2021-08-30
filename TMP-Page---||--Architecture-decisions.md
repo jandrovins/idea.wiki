@@ -5,7 +5,7 @@
 
 # Guidelines for adding new features
 ## Branches
-* Each new feature must have its own branch with the patter `dev_<feature>`. E.g. `dev_implementing_reviews_functionality`.
+* Each new feature must have its own branch with the pattern `dev_<feature>`. E.g. `dev_implementing_reviews_functionality`.
     *  This is preferred over forking the repository, since one needs not search other repos in order to check the current developments (one would only need to check `dev_` branches).
 ## Commits
 * Commit linearly every functional change.

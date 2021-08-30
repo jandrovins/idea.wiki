@@ -1,15 +1,17 @@
-# Quality protection of `master` branch:
-* Require pull request reviews before merging
-* Dismiss stale pull request approvals when new commits are pushed
-* Administrators included
+# Protección de la calidad de la rama `master`:
+* Requerir revisiones de solicitudes de extracción antes de la fusión
+* Desechar las aprobaciones de solicitudes de extracción obsoletas cuando se envían nuevas confirmaciones
+# Administradores incluidos
 
-# Guidelines for adding new features
-## Branches
-* Each new feature must have its own branch with the pattern `dev_<feature>`. E.g. `dev_implementing_reviews_functionality`.
-    *  This is preferred over forking the repository, since one needs not search other repos in order to check the current developments (one would only need to check `dev_` branches).
+# Pautas para añadir nuevas funcionalidades
+## Ramas
+* Cada nueva característica debe tener su propia rama con el patrón `dev_<función>`. Por ejemplo, `dev_implementar_revisiones_funcionales`.
+    * Esto es preferible a bifurcar el repositorio, ya que no es necesario buscar en otros repos para comprobar los desarrollos actuales (sólo habría que comprobar las ramas `dev_`).
 ## Commits
-* Commit linearly every functional change.
-    * An example of a functional change might be "Added route to `routes/web.php`", even if the controller to which it routes does not exist (the route is functional, but the controller is not). This way, if the controller is ill implemented, we can go back to exactly the point when everything was good.
-    * I.e., commit every functional change as soon as you implement it and avoid committing all your work only when you have finished the new feature. 
-    * "Linearly" means that if you implemented functional change *A* before functional change *B*, you should commit it in the order in which they were implemented. *B* should not be committed before *A*.
-    * This particular rule's purpose is to maintain Git history clean and be prepare to reverse changes when needed.
+* Confirmar linealmente cada cambio funcional.
+    * Un ejemplo de cambio funcional podría ser "Añadir ruta a `routes/web.php`", incluso si el controlador al que dirige no existe (la ruta es funcional, pero el controlador no). De esta manera, si el controlador está mal implementado, podemos volver exactamente al punto en el que todo estaba bien.
+    * Es decir, confirmar cada cambio funcional tan pronto como lo implementes y evitar confirmar todo tu trabajo sólo cuando hayas terminado la nueva función. 
+    * "Linealmente" significa que si implementaste el cambio funcional *A* antes del cambio funcional *B*, deberías confirmarlo en el orden en que fueron implementados. *B* no debe ser confirmado antes de *A*.
+    * El propósito de esta regla en particular es mantener limpio el historial de Git y estar preparado para revertir los cambios cuando sea necesario.
+
+Traducción realizada con la versión gratuita del traductor www.DeepL.com/Translator

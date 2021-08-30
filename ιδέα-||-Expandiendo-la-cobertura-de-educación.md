@@ -1,4 +1,4 @@
-# Qué es ιδέα?
+# ¿Qué es ιδέα?
 
 Idéa es una aplicación con el propósito de ampliar la cobertura de educación, mediante ideas interactivas y dinámicas, en la cual se permita aplicar mejoras al sistema educativo por medio de la ejecución de modelos internacionales que faciliten el aprendizaje, desde un punto de vista tanto técnico como socio-emocional.
 

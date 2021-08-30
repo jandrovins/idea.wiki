@@ -1,4 +1,11 @@
-* Quality protection of `master` branch:
-    * Require pull request reviews before merging
-    * Dismiss stale pull request approvals when new commits are pushed
-    * Administrators included
+# Quality protection of `master` branch:
+* Require pull request reviews before merging
+* Dismiss stale pull request approvals when new commits are pushed
+* Administrators included
+
+# Guidelines for adding new features
+* Each new feature must have its own branch with the patter `dev_<feature>`. E.g. `dev_implementing_reviews_functionality`.
+    *  This is preferred over forking the repository, since one needs not search other repos in order to check the current developments (one would only need to check `dev_` branches).
+* Commit linearly every functional change. 
+    * I.e., commit every functional change as soon as you implement it and avoid committing all your work only when you have finished the new feature. 
+    * "Linearly" means that if you implemented functional change A before functional change *B*, you should commit it in the order in which they were implemented. *B* should not be committed before *A*.

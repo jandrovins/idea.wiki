@@ -1,3 +1,5 @@
+EN PROGRESO...
+
 * Validaciones no en controlador. Validaciones en modelo
     * Así siempre valido desde un mismo lugar
     * Cuando tengo distintos controladores que necesitan validar una misma clase, es mejor que las validaciones estén solo en el modelo

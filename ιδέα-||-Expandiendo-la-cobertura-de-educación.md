@@ -4,9 +4,10 @@ Idéa es una aplicación con el propósito de ampliar la cobertura de educación
 
 Cabe destacar además, que la misma se ha concebido con un enfoque hacia el aprendizaje y la formación, no a la certificación. Es decir, se pretende exponer material dedicado a la enseñanza y alfabetización. Consiste en un apoyo que no va necesariamente enlazado a un grado académico.
 
-# Autores
+# Nuestro equipo
 * Adrián Gutiérrez
 * Simón Flórez
 * Vincent Arcila
 
-# 
+# Enlaces
+* Entregable: 

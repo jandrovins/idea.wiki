@@ -1,4 +1,4 @@
-# Application Description and objective
+# What is ιδέα?
 
 ιδέα is an application with the purpose of expanding the coverage of education, through interactive and dynamic ideas, in which it is possible to apply improvements to the educational system through the implementation of international models that facilitate learning, from both a technical and socio-emotional point of view.
 

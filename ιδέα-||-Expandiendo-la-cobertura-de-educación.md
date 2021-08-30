@@ -10,4 +10,6 @@ Cabe destacar además, que la misma se ha concebido con un enfoque hacia el apre
 * Vincent Arcila
 
 # Enlaces
-* Entregable: 
+* Entregable: https://github.com/jandrovins/idea/wiki/Entregable
+* Guía de estilo de programación: https://github.com/jandrovins/idea/wiki/Gu%C3%ADa-de-estilo-de-programaci%C3%B3n
+* Reglas de programación: https://github.com/jandrovins/idea/wiki/Reglas-de-programaci%C3%B3n

@@ -8,4 +8,5 @@
     *  This is preferred over forking the repository, since one needs not search other repos in order to check the current developments (one would only need to check `dev_` branches).
 * Commit linearly every functional change. 
     * I.e., commit every functional change as soon as you implement it and avoid committing all your work only when you have finished the new feature. 
-    * "Linearly" means that if you implemented functional change A before functional change *B*, you should commit it in the order in which they were implemented. *B* should not be committed before *A*.
+    * "Linearly" means that if you implemented functional change *A* before functional change *B*, you should commit it in the order in which they were implemented. *B* should not be committed before *A*.
+    * This particular rule's purpose is to maintain Git history clean and be prepare to reverse changes when needed.

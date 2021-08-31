@@ -15,3 +15,4 @@ EN PROGRESO...
 * Nombres de archivos de migraciones con fechas correctas
 * Nombres de tablas en bases de datos siempre en singular
 * Usar todos los métodos disponibles en la vista. No recaer siempre en el controlador
+* Coloque la información del autor del código de cada archivo en la parte de arriba de cada archivo (como un comentario).

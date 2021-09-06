@@ -1,3 +1,4 @@
+# Reglas generales
 * Validaciones no en controlador. Validaciones en modelo:
     * Así siempre valido desde un mismo lugar.
     * Cuando tengo distintos controladores que necesitan validar una misma clase, es mejor que las validaciones estén solo en el modelo.
@@ -14,3 +15,17 @@
 * Nombres de tablas en bases de datos siempre en singular.
 * Usar todos los métodos disponibles en la vista. No recaer siempre en el controlador, a menos que afecte de manera significativa el performance.
 * Coloque la información del autor del código de cada archivo en la parte de arriba de cada archivo (como un comentario).
+
+# Modelos
+* Siempre definir set y getters.
+* Poner siempre comentario que indice los atributos de la clase.
+* Siempre heredar de Model.
+
+# Controladores
+* Nunca hacer `echo` desde los controladores.
+* Siempre heredar de `Controller`.
+
+# Vistas
+* Siempre archivos `.blade.php`.
+* Nunca mezclar PHP con HTML.
+* Siempre heredar de `layouts/master.blade.php`.

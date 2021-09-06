@@ -9,6 +9,7 @@
 * Siempre definir set y getters.
 * Poner siempre comentario que indice los atributos de la clase.
 * Siempre heredar de Model.
+* Nombre de modelo siempre en singular.
 
 # Controladores
 * Nunca hacer `echo` desde los controladores.
@@ -31,7 +32,7 @@
 
 # Migraciones
 * Nombres de archivos de migraciones con fechas siempre correctas.
-* Nombres de tablas en bases de datos siempre en singular.
+* Nombres de tablas en bases de datos siempre en plural (modelos siempre en singular).
 
 # Rutas
 * Toda ruta debe estar asociada a un controlador.

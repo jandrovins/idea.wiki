@@ -1,5 +1,7 @@
+En esta página se listan los requerimientos del proyecto para un buen uso de Github.
+
 # Protección de la calidad de la rama `master`:
-* Se requieren revisiones de pull requests antes de hacer merge.
+* Se requieren siempre revisiones de pull requests antes de hacer merge.
 * Desechar las aprobaciones de los pull requests cuando se agreguen nuevos commits a la rama.
 
 # Pautas para añadir nuevas funcionalidades

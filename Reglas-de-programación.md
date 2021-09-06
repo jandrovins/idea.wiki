@@ -32,3 +32,7 @@
 # Migraciones
 * Nombres de archivos de migraciones con fechas siempre correctas.
 * Nombres de tablas en bases de datos siempre en singular.
+
+# Rutas
+* Toda ruta debe estar asociada a un controlador.
+* Siempre seguir el mismo formato de las primeras rutas. Mantener la uniformidad.

@@ -1,12 +1,16 @@
 En esta página se listan los requerimientos del proyecto para un buen uso de Github.
 
+# Generales
+* Todo lo relacionado a Git y Github (mensajes de commit, discusiones en issues y en pull requests, etc.) es preferible que se hagan en inglés.
+    * Excepción: La wiki será en español.
+
 # Protección de la calidad de la rama `master`:
 * Se requieren siempre revisiones de pull requests antes de hacer merge.
 * Desechar las aprobaciones de los pull requests cuando se agreguen nuevos commits a la rama.
 
 # Pautas para añadir nuevas funcionalidades
 ## Ramas
-* Cada nueva característica debe tener su propia rama con el patrón `dev_<funcionalidad>`. Por ejemplo, `dev_implementando_clase_review`.
+* Cada nueva característica debe tener su propia rama con el patrón `dev_<funcionalidad>`. Por ejemplo, `dev_add_review_class`.
     * Esto es preferible a hacer fork del repositorio, ya que no se hace necesario buscar en otros repos para comprobar el progreso actual de cada funcionalidad (sólo habría que comprobar las ramas `dev_`).
 
 ## Commits

@@ -6,7 +6,7 @@
 * Coloque la información del autor del código de cada archivo en la parte de arriba de cada archivo (como un comentario).
 
 # Modelos
-* Siempre definir set y getters.
+* Siempre definir setters y getters.
 * Poner siempre comentario que indice los atributos de la clase.
 * Siempre heredar de Model.
 * Nombre de modelo siempre en singular.

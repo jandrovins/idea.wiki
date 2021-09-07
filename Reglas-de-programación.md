@@ -7,7 +7,7 @@
 
 # Modelos
 * Siempre definir setters y getters.
-* Poner siempre comentario que indice los atributos de la clase.
+* Poner siempre comentario que indique los atributos de la clase.
 * Siempre heredar de Model.
 * Nombre de modelo siempre en singular.
 

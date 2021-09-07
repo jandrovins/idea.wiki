@@ -11,6 +11,7 @@ En esta página se listan los requerimientos del proyecto para un buen uso de Gi
 
 ## Commits
 * **Siempre usar la herramienta de formateo de código antes de hacer commit**. Detalles en [la Guía de estilo](https://github.com/jandrovins/idea/wiki/Gu%C3%ADa-de-estilo-de-programaci%C3%B3n) del proyecto.
+* Mensajes de commit en inglés.
 * Hacer commits linealmente de cada cambio funcional.
     * Un ejemplo de cambio funcional podría ser "Añadir ruta a `routes/web.php`", incluso si el controlador al que dirige la ruta todavía no existe (la ruta es funcional, pero el controlador no). De esta manera, si el controlador está mal implementado, podemos volver exactamente al punto en el que todo estaba bien.
     * Se requieren hacer commits a cada cambio funcional tan pronto como se implemente y se debe evitar hacer commit de todo el trabajo sólo cuando hayas terminado la nueva funcionalidad. 

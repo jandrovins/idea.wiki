@@ -13,3 +13,4 @@ Cabe destacar además, que la misma se ha concebido con un enfoque hacia el apre
 * Entregable: https://github.com/jandrovins/idea/wiki/Entregable
 * Guía de estilo de programación: https://github.com/jandrovins/idea/wiki/Gu%C3%ADa-de-estilo-de-programaci%C3%B3n
 * Reglas de programación: https://github.com/jandrovins/idea/wiki/Reglas-de-programaci%C3%B3n
+* Uso de Github y Control de versiones: https://github.com/jandrovins/idea/wiki/Uso-de-Github-y-control-de-versiones

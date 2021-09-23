@@ -12,7 +12,7 @@ Cabe destacar, además, que la misma se ha concebido con un enfoque hacia el apr
 
 # 3. Diagrama de clases
 
-[[https://github.com/jandrovins/forthelego/blob/master/Diagrama%20de%20Clases%20con%20Correcciones.svg|alt=Diagrama de clases]]
+[[https://github.com/jandrovins/forthelego/blob/master/Class%20Diagram.svg|alt=Diagrama de clases]]
 
 # 4. Diagrama de arquitectura
 

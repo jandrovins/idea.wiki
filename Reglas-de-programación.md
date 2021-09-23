@@ -24,7 +24,7 @@
 * Siempre heredar de `layouts/master.blade.php`.
 * Usar todos los métodos disponibles en la vista. No recaer siempre en el controlador, a menos que afecte de manera significativa el performance.
 * No cargar instancias de modelos dinámicamente (en runtime) cuando no es necesario:
-    * En la vista se necesita una instancia de un modelo A, y también se necesita sus instancias de otro modelo asocioado B.
+    * En la vista se necesitan varias instancias de un modelo A, y también se necesitan sus instancias de otro modelo asocioado B.
     * Desde el controlador solo se cargan todas las instancias del modelo A pero no los de B.
     * Esto hace que la vista tenga que hacer transacciones con la BD para cargar las instancias de B asociadas a las instancias de B.
     * Esto se soluciona cargando las instances de B junto con las de A desde el controlador para enviarse a la vista.

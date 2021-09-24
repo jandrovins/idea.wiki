@@ -16,5 +16,5 @@ Cabe destacar, además, que la misma se ha concebido con un enfoque hacia el apr
 
 # 4. Diagrama de arquitectura
 
-[[https://drive.google.com/file/d/1ZMKhgpyK9GFYfPBm6LN58nBPb3K4wc8k/view?usp=sharing|alt=Diagrama de arquitectura]]
+[[https://drive.google.com/file/d/1ZMKhgpyK9GFYfPBm6LN58nBPb3K4wc8k/view?usp=sharing]]
 

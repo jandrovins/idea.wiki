@@ -16,5 +16,5 @@ Cabe destacar, además, que la misma se ha concebido con un enfoque hacia el apr
 
 # 4. Diagrama de arquitectura
 
-[[https://github.com/jandrovins/forthelego/blob/master/DiagramaArquitectura.svg|alt=Diagrama de arquitectura]]
+[[https://github.com/jandrovins/forthelego/blob/master/DiagramaArquitectura.png|alt=Diagrama de arquitectura]]
 

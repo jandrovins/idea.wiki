@@ -37,5 +37,27 @@ Una vez descargado el [archivo PDF](https://drive.google.com/uc?export=view&id=1
 
 ***
 # Paginación de lista de cursos
-Por comodidad del usuario y minimizar las consultas a base de datos, nuestros cursos son divididos en listas de 10 cursos por página. Esto es posible gracias a botones de navegación al final de cada página. Su controlador asociado es `userspace/CourseController`, en el que se paginan los cursos al realizar la consulta a base de datos. Puede encontrar la implementación en el siguiente [enlace](https://github.com/jandrovins/idea/blob/master/app/Http/Controllers/userspace/CourseController.php). Para el usuario, esto puede verse como la siguiente [imagen](https://drive.google.com/uc?export=view&id=1BZguTbdahdF0neFEDqmtsgODTgLCye7n)
+Por comodidad del usuario y minimizar las consultas a base de datos, nuestros cursos son divididos en listas de 10 cursos por página. Esto es posible gracias a botones de navegación al final de cada página. Su controlador asociado es `userspace/CourseController`, en el que se paginan los cursos al realizar la consulta a base de datos. Para el usuario, esto puede verse como la siguiente [imagen](https://drive.google.com/uc?export=view&id=1BZguTbdahdF0neFEDqmtsgODTgLCye7n). El código asociado a esta funcionalidad se encuentra en [CourseController.php](https://github.com/jandrovins/idea/blob/master/app/Http/Controllers/userspace/CourseController.php) en las líneas 21, 35 y 47, y en [CourseAdminController.php](https://github.com/jandrovins/idea/blob/master/app/Http/Controllers/admin/CourseAdminController.php) en la linea 17.
+```php
+// CourseAdminController.php
+// ...
+    public function list()
+    {
+        $data = [
+            'title' => __('messages.course.list.admin.cardTitle'),
+            'courses' => Course::with('lessons')->paginate(10),
+        ];
+
+        return view('admin.courses.list')->with('data', $data);
+    }
+// ...
+```
+Y en las vistas `admin.courses.list` y `courses.list` como:
+```blade
+<!-- admin/courses/list.blade.php -->
+                <div class="card-footer">
+                    <div class="d-flex flex-row justify-content-center">{{ $data["courses"]->links() }}</div>
+                </div>
+```
+
 <p align="center"><img src="https://drive.google.com/uc?export=view&id=1BZguTbdahdF0neFEDqmtsgODTgLCye7n" width="800"></p>

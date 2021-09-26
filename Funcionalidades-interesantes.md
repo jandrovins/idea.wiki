@@ -32,8 +32,8 @@ Las lecciones dentro de nuestros cursos permiten descargar cada una individualme
 Podemos ver el botón de descarga en la vista [`resources/views/lesson/show.blade.php`](https://github.com/jandrovins/idea/blob/master/resources/views/courses/listTop.blade.php). El usuario lo vería tal y como se observa en la siguiente [imagen](https://drive.google.com/uc?export=view&id=1Y3aLthR3k73qksgjMUmQ8zY8ILknmM9N)
 <p align="center"><img src="https://drive.google.com/uc?export=view&id=1Y3aLthR3k73qksgjMUmQ8zY8ILknmM9N" width="800"></p>
 
-Una vez descargado el [archivo PDF](https://drive.google.com/file/d/1WDNc0m7NbcI2RLVBUGZTy0hMO3lTDk66/view), puede verse la lección de manera local. 
-<p align="center"><img src="https://drive.google.com/file/d/1WDNc0m7NbcI2RLVBUGZTy0hMO3lTDk66/view" width="800"></p>
+Una vez descargado el [archivo PDF](https://drive.google.com/uc?export=view&id=1WDNc0m7NbcI2RLVBUGZTy0hMO3lTDk66), puede verse la lección de manera local. 
+<p align="center"><img src="https://drive.google.com/uc?export=view&id=1WDNc0m7NbcI2RLVBUGZTy0hMO3lTDk66" width="800"></p>
 
 ***
 # Paginación de lista de cursos

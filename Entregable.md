@@ -1,6 +1,6 @@
 # 1. Logo del equipo
 
-[[https://github.com/jandrovins/forthelego/blob/master/logo.png|alt=Logo]]
+<p align="center"><img src="https://drive.google.com/uc?export=view&id=1Zeyd2diANNqCjbnqdg8S0qBOWJOM818U" ></p>
 
 # 2. Modelo verbal definitivo
 
@@ -12,9 +12,10 @@ Cabe destacar, además, que la misma se ha concebido con un enfoque hacia el apr
 
 # 3. Diagrama de clases
 
-[[https://drive.google.com/file/d/1yclGLr-oYjcZ1g4o0OT6jb1wCi7EzE-y/view?usp=sharing]]
+[Link al diagrama de clases en Google Drive](https://drive.google.com/file/d/1yclGLr-oYjcZ1g4o0OT6jb1wCi7EzE-y/view?usp=sharing)
+<p align="center"><img src="https://drive.google.com/uc?export=view&id=1yclGLr-oYjcZ1g4o0OT6jb1wCi7EzE-y" ></p>
 
 # 4. Diagrama de arquitectura
 
-[[https://drive.google.com/file/d/1ZMKhgpyK9GFYfPBm6LN58nBPb3K4wc8k/view?usp=sharing]]
-
+[Link al diagrama de arquitectura en Google Drive](https://drive.google.com/file/d/1ZMKhgpyK9GFYfPBm6LN58nBPb3K4wc8k/view?usp=sharing)
+<p align="center"><img src="https://drive.google.com/uc?export=view&id=1MI4nSjSIMnVfr8Rdcz1ThfmfublhByjd" ></p>

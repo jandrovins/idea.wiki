@@ -25,5 +25,15 @@ Nuestros cursos permiten tener reseñas dejadas por usuarios que incluyen una pu
 Su vista asociada es [`resources/views/courses/listTop.blade.php`](https://github.com/jandrovins/idea/blob/master/resources/views/courses/listTop.blade.php). Una [imagen](https://drive.google.com/file/d/1TPRNyASZRsf79_YUr8PYY1Zdu_VZXG4m/view?usp=sharing) de la página funcional que muestra el top 3 de cursos:
 <p align="center"><img src="https://drive.google.com/uc?export=view&id=1TPRNyASZRsf79_YUr8PYY1Zdu_VZXG4m" width="800"></p>
 
+***
+# Descarga de lecciones como PDF
+Las lecciones dentro de nuestros cursos permiten descargar cada una individualmente en formato PDF. Esto, a través de un botón de descarga en la parte superior. Su controlador asociado es `userspace/LessonController`, en el que la descarga es realizada por la funcion createPDF(). Puede encontrar el código implementado en el siguiente [enlace](https://github.com/jandrovins/idea/blob/master/app/Http/Controllers/userspace/LessonController.php).
+
+Podemos ver el botón de descarga en la vista [`resources/views/lesson/show.blade.php`](https://github.com/jandrovins/idea/blob/master/resources/views/courses/listTop.blade.php). El usuario lo vería tal y como se observa en la siguiente [imagen](https://drive.google.com/file/d/1Y3aLthR3k73qksgjMUmQ8zY8ILknmM9N/view?usp=sharing)
+<p align="center"><img src="https://drive.google.com/file/d/1Y3aLthR3k73qksgjMUmQ8zY8ILknmM9N/view?usp=sharing" width="800"></p>
+
+Una vez descargado el [archivo PDF](https://drive.google.com/file/d/1WDNc0m7NbcI2RLVBUGZTy0hMO3lTDk66/view?usp=sharing), puede verse la lección de manera local. 
+<p align="center"><img src="https://drive.google.com/file/d/1WDNc0m7NbcI2RLVBUGZTy0hMO3lTDk66/view?usp=sharing" width="800"></p>
 
 ***
+# Paginación de lista de cursos

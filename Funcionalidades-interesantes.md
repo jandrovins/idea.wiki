@@ -37,3 +37,5 @@ Una vez descargado el [archivo PDF](https://drive.google.com/uc?export=view&id=1
 
 ***
 # Paginación de lista de cursos
+Por comodidad del usuario y minimizar las consultas a base de datos, nuestros cursos son divididos en listas de 10 cursos por página. Esto es posible gracias a botones de navegación al final de cada página. Su controlador asociado es `userspace/CourseController`, en el que se paginan los cursos al realizar la consulta a base de datos. Puede encontrar la implementación en el siguiente [enlace](https://github.com/jandrovins/idea/blob/master/app/Http/Controllers/userspace/CourseController.php). Para el usuario, esto puede verse como la siguiente [imagen](https://drive.google.com/uc?export=view&id=1BZguTbdahdF0neFEDqmtsgODTgLCye7n)
+<p align="center"><img src="https://drive.google.com/uc?export=view&id=1BZguTbdahdF0neFEDqmtsgODTgLCye7n" width="800"></p>

@@ -29,8 +29,8 @@ Su vista asociada es [`resources/views/courses/listTop.blade.php`](https://githu
 # Descarga de lecciones como PDF
 Las lecciones dentro de nuestros cursos permiten descargar cada una individualmente en formato PDF. Esto, a través de un botón de descarga en la parte superior. Su controlador asociado es `userspace/LessonController`, en el que la descarga es realizada por la funcion createPDF(). Puede encontrar el código implementado en el siguiente [enlace](https://github.com/jandrovins/idea/blob/master/app/Http/Controllers/userspace/LessonController.php).
 
-Podemos ver el botón de descarga en la vista [`resources/views/lesson/show.blade.php`](https://github.com/jandrovins/idea/blob/master/resources/views/courses/listTop.blade.php). El usuario lo vería tal y como se observa en la siguiente [imagen](https://drive.google.com/file/d/1Y3aLthR3k73qksgjMUmQ8zY8ILknmM9N/view?usp=sharing)
-<p align="center"><img src="https://drive.google.com/file/d/1Y3aLthR3k73qksgjMUmQ8zY8ILknmM9N/view?usp=sharing" width="800"></p>
+Podemos ver el botón de descarga en la vista [`resources/views/lesson/show.blade.php`](https://github.com/jandrovins/idea/blob/master/resources/views/courses/listTop.blade.php). El usuario lo vería tal y como se observa en la siguiente [imagen](https://drive.google.com/uc?export=view&id=1Y3aLthR3k73qksgjMUmQ8zY8ILknmM9N)
+<p align="center"><img src="https://drive.google.com/uc?export=view&id=1Y3aLthR3k73qksgjMUmQ8zY8ILknmM9N" width="800"></p>
 
 Una vez descargado el [archivo PDF](https://drive.google.com/file/d/1WDNc0m7NbcI2RLVBUGZTy0hMO3lTDk66/view), puede verse la lección de manera local. 
 <p align="center"><img src="https://drive.google.com/file/d/1WDNc0m7NbcI2RLVBUGZTy0hMO3lTDk66/view" width="800"></p>

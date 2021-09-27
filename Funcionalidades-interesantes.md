@@ -7,7 +7,7 @@ Cuando una página no se encuentre, se despliega nuestra página personalizada d
 
 ***
 # Top 3 de cursos con mejor puntuación por usuarios
-Nuestros cursos permiten tener reseñas dejadas por usuarios que incluyen una puntuación de 0 a 10. Hay una sección de nuestra aplicación web que permite ver los cursos mejor puntuados. El controlador asociado es `userspace/CourseController` y su método inicia alrededor de la línea 74; el siguiente texto resaltado es un [link al código del controlador](https://github.com/jandrovins/idea/blob/master/app/Http/Controllers/userspace/CourseController.php#L74-L85):
+Nuestros cursos permiten tener reseñas dejadas por usuarios que incluyen una puntuación de 0 a 10. Hay una sección de nuestra aplicación web que permite ver los cursos mejor puntuados. El controlador asociado es `userspace/CourseController` y su método inicia en la línea 74; el siguiente texto resaltado es un [link al código del controlador](https://github.com/jandrovins/idea/blob/master/app/Http/Controllers/userspace/CourseController.php#L74-L85):
 ```php
     public function listTop()
     {

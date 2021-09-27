@@ -12,8 +12,8 @@ Cabe destacar, además, que la misma se ha concebido con un enfoque hacia el apr
 
 # 3. Diagrama de clases
 
-[Link al diagrama de clases en Google Drive](https://drive.google.com/file/d/1yclGLr-oYjcZ1g4o0OT6jb1wCi7EzE-y/view?usp=sharing)
-<p align="center"><img src="https://drive.google.com/uc?export=view&id=1yclGLr-oYjcZ1g4o0OT6jb1wCi7EzE-y" ></p>
+[Link al diagrama de clases en Google Drive](https://drive.google.com/file/d/1BM9Paz59QAZHh38fp9LqMKWYPb25iKfr/view?usp=sharing)
+<p align="center"><img src="https://drive.google.com/uc?export=view&id=1BM9Paz59QAZHh38fp9LqMKWYPb25iKfr" ></p>
 
 # 4. Diagrama de arquitectura
 

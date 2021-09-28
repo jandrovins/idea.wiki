@@ -10,6 +10,7 @@
 * Poner siempre comentario que indique los atributos de la clase.
 * Siempre heredar de Model.
 * Nombre de modelo siempre en singular.
+* Agregar método de validación de campos que se debe llamar antes de crear cada modelo.
 
 # Controladores
 * Nunca hacer `echo` desde los controladores.
@@ -35,5 +36,5 @@
 * Nombres de tablas en bases de datos siempre en plural (modelos siempre en singular).
 
 # Rutas
-* Toda ruta debe estar asociada a un controlador.
+* Toda ruta debe estar asociada a un método de algún controlador.
 * Siempre seguir el mismo formato de las primeras rutas. Mantener la uniformidad.
